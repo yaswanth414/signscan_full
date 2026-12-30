@@ -1,0 +1,18 @@
+{
+  "num_classes": 55,
+  "train_images": 6200,
+  "val_images": 1478,
+  "stage1_val_accuracy": 69.35,
+  "final_val_accuracy": 71.72,
+  "tflite_sample_accuracy": 70.45,
+  "left_right_errors": 42,
+  "total_val_errors": 418,
+  "tflite_size_mb": 4.91,
+  "input_size": [
+    224,
+    224,
+    3
+  ],
+  "preprocessing": "mobilenet_v2_minus1_to_1",
+  "horizontal_flip": false
+}

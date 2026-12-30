@@ -1,0 +1,277 @@
+{
+  "all moto vehicle prohibited": {
+    "displayName": "All Motor Vehicles Prohibited",
+    "category": "Regulatory",
+    "meaning": "Entry is strictly prohibited for all types of motor vehicles on this road or zone."
+  },
+  "axle load limit": {
+    "displayName": "Axle Load Limit",
+    "category": "Regulatory",
+    "meaning": "Restricts vehicles whose axle load exceeds the weight displayed on the sign."
+  },
+  "compulsary ahead": {
+    "displayName": "Compulsory Ahead",
+    "category": "Regulatory",
+    "meaning": "Vehicles must proceed straight ahead only; turning left or right is prohibited."
+  },
+  "compulsary keep left": {
+    "displayName": "Compulsory Keep Left",
+    "category": "Regulatory",
+    "meaning": "Vehicles are required to keep to the left side of the road or traffic island."
+  },
+  "compulsary turn left ahead": {
+    "displayName": "Compulsory Turn Left Ahead",
+    "category": "Regulatory",
+    "meaning": "Drivers must turn left at the intersection or road section ahead."
+  },
+  "compulsary turn right ahead": {
+    "displayName": "Compulsory Turn Right Ahead",
+    "category": "Regulatory",
+    "meaning": "Drivers must turn right at the intersection or road section ahead."
+  },
+  "cross road": {
+    "displayName": "Cross Road",
+    "category": "Warning",
+    "meaning": "Warns of a road intersection ahead. Slow down and watch for crossing traffic."
+  },
+  "dangerous dip": {
+    "displayName": "Dangerous Dip",
+    "category": "Warning",
+    "meaning": "Indicates a sharp dip or depression in the road ahead. Reduce speed immediately."
+  },
+  "falling rocks": {
+    "displayName": "Falling Rocks",
+    "category": "Warning",
+    "meaning": "Warns of possible falling stones or rocks on the road in hilly or mountainous areas."
+  },
+  "gap in median": {
+    "displayName": "Gap in Median",
+    "category": "Warning",
+    "meaning": "Indicates a break or opening in the central road divider where vehicles may turn or cross."
+  },
+  "give way": {
+    "displayName": "Give Way",
+    "category": "Regulatory",
+    "meaning": "Yield the right of way to traffic on the major road ahead before merging or crossing."
+  },
+  "guarded level crossing": {
+    "displayName": "Guarded Level Crossing",
+    "category": "Warning",
+    "meaning": "Warns of a manned railway crossing with gates ahead. Approach carefully and obey signals."
+  },
+  "height limit": {
+    "displayName": "Height Limit",
+    "category": "Regulatory",
+    "meaning": "Vehicles exceeding the indicated height are prohibited due to low clearance ahead."
+  },
+  "horn prohibited": {
+    "displayName": "Horn Prohibited",
+    "category": "Regulatory",
+    "meaning": "Honking is strictly prohibited in this silence zone (e.g., near hospitals or schools)."
+  },
+  "hospital ahead": {
+    "displayName": "Hospital Ahead",
+    "category": "Informational",
+    "meaning": "Indicates a hospital or medical emergency facility nearby. Avoid honking and drive carefully."
+  },
+  "hump or rough road": {
+    "displayName": "Hump or Rough Road",
+    "category": "Warning",
+    "meaning": "Warns of a speed breaker, hump, or uneven road surface ahead. Slow down."
+  },
+  "left hand curve": {
+    "displayName": "Left Hand Curve",
+    "category": "Warning",
+    "meaning": "Warns of a curve bending to the left ahead. Reduce speed and stay in your lane."
+  },
+  "left reverse bend": {
+    "displayName": "Left Reverse Bend",
+    "category": "Warning",
+    "meaning": "Warns of an S-shaped double bend ahead curving first to the left, then right."
+  },
+  "left turn prohibited": {
+    "displayName": "Left Turn Prohibited",
+    "category": "Regulatory",
+    "meaning": "Turning left is strictly prohibited at this intersection or stretch of road."
+  },
+  "loose gravel": {
+    "displayName": "Loose Gravel",
+    "category": "Warning",
+    "meaning": "Warns of loose stones or gravel on the road surface that may cause skidding."
+  },
+  "men at work": {
+    "displayName": "Men at Work",
+    "category": "Warning",
+    "meaning": "Indicates road construction or maintenance workers ahead. Slow down and proceed cautiously."
+  },
+  "narrow bridge": {
+    "displayName": "Narrow Bridge",
+    "category": "Warning",
+    "meaning": "Warns that the bridge ahead is narrower than the road. Reduce speed and watch oncoming traffic."
+  },
+  "narrow road ahead": {
+    "displayName": "Narrow Road Ahead",
+    "category": "Warning",
+    "meaning": "Warns that the roadway becomes narrower ahead. Drive cautiously."
+  },
+  "no entry": {
+    "displayName": "No Entry",
+    "category": "Regulatory",
+    "meaning": "Entry is strictly prohibited for all vehicles in this direction."
+  },
+  "no parking": {
+    "displayName": "No Parking",
+    "category": "Regulatory",
+    "meaning": "Parking vehicles is prohibited in this zone. Parked vehicles may be fined or towed."
+  },
+  "no stopping or standing": {
+    "displayName": "No Stopping or Standing",
+    "category": "Regulatory",
+    "meaning": "Stopping, standing, or parking of vehicles is strictly prohibited at all times."
+  },
+  "overtaking prohibited": {
+    "displayName": "Overtaking Prohibited",
+    "category": "Regulatory",
+    "meaning": "Overtaking other vehicles is prohibited on this stretch due to low visibility or safety risk."
+  },
+  "pass either side": {
+    "displayName": "Pass Either Side",
+    "category": "Regulatory",
+    "meaning": "Vehicles may pass on either the left or right side of the obstacle or island ahead."
+  },
+  "pedestrian crossing": {
+    "displayName": "Pedestrian Crossing",
+    "category": "Warning",
+    "meaning": "Indicates a zebra crossing ahead. Slow down and be prepared to stop for pedestrians."
+  },
+  "petrol pump": {
+    "displayName": "Petrol Pump",
+    "category": "Informational",
+    "meaning": "Informs motorists that a fuel/petrol station is located ahead or nearby."
+  },
+  "quay side or river bank": {
+    "displayName": "Quay Side or River Bank",
+    "category": "Warning",
+    "meaning": "Warns that the road ahead leads directly toward a river bank, dock, or unprotected water edge."
+  },
+  "restriction ends": {
+    "displayName": "Restriction Ends",
+    "category": "Regulatory",
+    "meaning": "Marks the end of any previous speed or driving restrictions imposed on this road."
+  },
+  "right hand curve": {
+    "displayName": "Right Hand Curve",
+    "category": "Warning",
+    "meaning": "Warns of a curve bending to the right ahead. Reduce speed and stay in your lane."
+  },
+  "right reverse bend": {
+    "displayName": "Right Reverse Bend",
+    "category": "Warning",
+    "meaning": "Warns of an S-shaped double bend ahead curving first to the right, then left."
+  },
+  "right turn prohibited": {
+    "displayName": "Right Turn Prohibited",
+    "category": "Regulatory",
+    "meaning": "Turning right is strictly prohibited at this intersection or stretch of road."
+  },
+  "road widens ahead": {
+    "displayName": "Road Widens Ahead",
+    "category": "Warning",
+    "meaning": "Indicates that the road width increases ahead, allowing more room for traffic."
+  },
+  "roundabout": {
+    "displayName": "Roundabout",
+    "category": "Warning",
+    "meaning": "Warns of a circular traffic junction ahead. Slow down and yield to vehicles already inside."
+  },
+  "school ahead": {
+    "displayName": "School Ahead",
+    "category": "Warning",
+    "meaning": "A school zone is ahead. Slow down, watch carefully for children, and avoid honking."
+  },
+  "side road left": {
+    "displayName": "Side Road Left",
+    "category": "Warning",
+    "meaning": "Warns of a side road joining from the left ahead. Watch for entering vehicles."
+  },
+  "side road right": {
+    "displayName": "Side Road Right",
+    "category": "Warning",
+    "meaning": "Warns of a side road joining from the right ahead. Watch for entering vehicles."
+  },
+  "slippery road": {
+    "displayName": "Slippery Road",
+    "category": "Warning",
+    "meaning": "Warns that the road surface ahead may be slippery. Avoid sudden braking or sharp turns."
+  },
+  "speed limit 100": {
+    "displayName": "Speed Limit (100 km/h)",
+    "category": "Regulatory",
+    "meaning": "Maximum permissible driving speed is 100 km/h on this road."
+  },
+  "speed limit 30": {
+    "displayName": "Speed Limit (30 km/h)",
+    "category": "Regulatory",
+    "meaning": "Maximum permissible driving speed is 30 km/h on this road."
+  },
+  "speed limit 50": {
+    "displayName": "Speed Limit (50 km/h)",
+    "category": "Regulatory",
+    "meaning": "Maximum permissible driving speed is 50 km/h on this road."
+  },
+  "staggered intersection": {
+    "displayName": "Staggered Intersection",
+    "category": "Warning",
+    "meaning": "Warns of two offset side roads joining the main road close together. Proceed cautiously."
+  },
+  "steep ascent": {
+    "displayName": "Steep Ascent",
+    "category": "Warning",
+    "meaning": "Warns of a steep upward slope ahead. Shift to a lower gear if needed."
+  },
+  "steep descent": {
+    "displayName": "Steep Descent",
+    "category": "Warning",
+    "meaning": "Warns of a steep downward slope ahead. Use lower gear and control your speed."
+  },
+  "stop": {
+    "displayName": "Stop Sign",
+    "category": "Regulatory",
+    "meaning": "Come to a complete halt before the stop line and yield to cross traffic and pedestrians."
+  },
+  "straight prohibited": {
+    "displayName": "Straight Prohibited",
+    "category": "Regulatory",
+    "meaning": "Proceeding straight ahead is prohibited; drivers must turn at the intersection."
+  },
+  "t intersection": {
+    "displayName": "T-Intersection",
+    "category": "Warning",
+    "meaning": "Warns that the road ends at a T-junction ahead. Slow down and prepare to turn left or right."
+  },
+  "u turn": {
+    "displayName": "U-Turn",
+    "category": "Informational",
+    "meaning": "Indicates a designated spot where drivers are permitted to make a U-turn safely."
+  },
+  "u turn prohibited": {
+    "displayName": "U-Turn Prohibited",
+    "category": "Regulatory",
+    "meaning": "Making a U-turn is strictly prohibited at this intersection or stretch of road."
+  },
+  "unguarded level crossing": {
+    "displayName": "Unguarded Level Crossing",
+    "category": "Warning",
+    "meaning": "Warns of an unmanned railway crossing without gates. Stop, look both ways, and listen before crossing."
+  },
+  "width limit": {
+    "displayName": "Width Limit",
+    "category": "Regulatory",
+    "meaning": "Restricts vehicles wider than the limit shown from entering the road ahead."
+  },
+  "y intersection": {
+    "displayName": "Y-Intersection",
+    "category": "Warning",
+    "meaning": "Warns that the road splits into two branches ahead like a Y-shape. Slow down and choose your lane."
+  }
+}

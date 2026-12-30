@@ -13,6 +13,15 @@
         <item name="android:windowFullscreen">true</item>
     </style>
 
+    <!-- Shape for Profile Header rounded bottom corners -->
+    <style name="ShapeAppearanceOverlay.App.CornerBottom" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">0dp</item>
+        <item name="cornerSizeTopRight">0dp</item>
+        <item name="cornerSizeBottomLeft">24dp</item>
+        <item name="cornerSizeBottomRight">24dp</item>
+    </style>
+
     <!-- Styles for Add New Fine Page -->
     <style name="LabelStyle">
         <item name="android:layout_width">match_parent</item>

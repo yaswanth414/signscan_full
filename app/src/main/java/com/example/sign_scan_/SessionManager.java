@@ -76,6 +76,10 @@ public class SessionManager {
         return sharedPreferences.getString(KEY_USER_NAME, "User");
     }
 
+    public String getEmail() {
+        return sharedPreferences.getString(KEY_USER_EMAIL, "No Email");
+    }
+
     public String getUserRole() {
         return sharedPreferences.getString(KEY_USER_ROLE, "User");
     }

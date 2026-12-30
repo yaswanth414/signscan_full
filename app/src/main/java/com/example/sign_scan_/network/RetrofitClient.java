@@ -11,7 +11,7 @@ import retrofit2.converter.gson.GsonConverterFactory;
 public class RetrofitClient {
 
     // Android Emulator → Django localhost
-    private static final String BASE_URL = "http://10.0.2.2:8000/api/";
+    private static final String BASE_URL = "http://10.252.194.95:8000/api/";
 
     private static Retrofit retrofit;
     private static Retrofit authenticatedRetrofit;

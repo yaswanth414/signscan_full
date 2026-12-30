@@ -24,6 +24,15 @@ public class UserDashboardActivity extends AppCompatActivity {
             tvWelcomeName.setText("Welcome back, " + fullName + " ! 👋");
         }
 
+        // Profile Button Logic
+        MaterialButton btnProfile = findViewById(R.id.btnProfile);
+        if (btnProfile != null) {
+            btnProfile.setOnClickListener(v -> {
+                Intent intent = new Intent(UserDashboardActivity.this, ProfileActivity.class);
+                startActivity(intent);
+            });
+        }
+
         // Setup Dashboard Items
         setupDashboardItem(R.id.cardImageUpload, "Image Upload", "Detect signs from gallery images", "#A855F7", R.drawable.ic_upload_dashboard, ImageUploadActivity.class);
         setupDashboardItem(R.id.cardSignLibrary, "Sign Library", "Browse all Indian traffic signs", "#10B981", R.drawable.ic_library_dashboard, TrafficSignLibraryActivity.class);
@@ -37,17 +46,6 @@ public class UserDashboardActivity extends AppCompatActivity {
             btnSubscribe.setOnClickListener(v -> {
                 Intent intent = new Intent(UserDashboardActivity.this, SubscriptionActivity.class);
                 startActivity(intent);
-            });
-        }
-
-        MaterialButton btnSignOut = findViewById(R.id.btnSignOut);
-        if (btnSignOut != null) {
-            btnSignOut.setOnClickListener(v -> {
-                sessionManager.logout();
-                Intent intent = new Intent(UserDashboardActivity.this, UserLoginActivity.class);
-                intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
-                startActivity(intent);
-                finish();
             });
         }
     }
